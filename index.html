@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guía Maestra de Cumplimiento - Estándar XV (Anthony Robles)</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f9;
+            color: #333;
+            margin: 0;
+            padding: 20px;
+            line-height: 1.6;
+        }
+        .container {
+            max-width: 1800px;
+            margin: auto;
+            background: #fff;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+        h1 {
+            text-align: center;
+            color: #003366;
+            border-bottom: 2px solid #003366;
+            padding-bottom: 10px;
+            margin-bottom: 30px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+            font-size: 14px;
+        }
+        th, td {
+            padding: 12px;
+            text-align: left;
+            border: 1px solid #ddd;
+            vertical-align: top;
+        }
+        th {
+            background-color: #004a99;
+            color: white;
+            font-size: 15px;
+        }
+        tr:nth-child(even) {
+            background-color: #f8f9fa;
+        }
+        td ul {
+            padding-left: 20px;
+            margin: 0;
+            list-style-type: square;
+        }
+        li {
+            margin-bottom: 10px;
+        }
+        .standard-id {
+            font-weight: bold;
+            color: #003366;
+            font-size: 16px;
+            white-space: nowrap;
+        }
+        .requirement-text {
+            font-style: italic;
+            color: #444;
+        }
+        .components-list ol {
+            padding-left: 20px;
+            margin: 0;
+        }
+        .objective {
+             background-color: #e3f2fd;
+             font-weight: 500;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Guía Maestra de Cumplimiento del Estándar XV</h1>
+        <p>Este documento detalla cada requerimiento asignado a <strong>Anthony Robles</strong>, desglosa sus componentes clave, especifica los documentos que se deben presentar a DEAC como evidencia y explica cómo cada pieza cumple con el estándar.</p>
+
+        <table>
+            <thead>
+                <tr>
+                    <th style="width:8%;">Estándar (ID)</th>
+                    <th style="width:17%;">Requerimiento Principal de DEAC</th>
+                    <th style="width:15%;">Componentes Clave</th>
+                    <th style="width:15%;">Objetivo a Demostrar (Resumen)</th>
+                    <th style="width:25%;">Documentos a Presentar a DEAC</th>
+                    <th style="width:20%;">Explicación Detallada del Cumplimiento</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td class="standard-id">XV-C-3</td>
+                    <td class="requirement-text">Describa cómo la infraestructura tecnológica es adecuada para respaldar sus programas educativos, servicios de apoyo y operaciones administrativas de manera sostenible.</td>
+                    <td class="components-list">
+                        <ol>
+                            <li>Respaldo a Programas Educativos</li>
+                            <li>Respaldo a Servicios de Apoyo</li>
+                            <li>Respaldo a Operaciones Administrativas</li>
+                            <li>Garantía de Sostenibilidad</li>
+                        </ol>
+                    </td>
+                    <td class="objective">Demostrar que la tecnología es un ecosistema estratégico, completo y sostenible que respalda toda la operación de la universidad.</td>
+                    <td>
+                        <ul>
+                            <li><strong>Documento: Diagrama de la Arquitectura Tecnológica</strong></li>
+                            <li><strong>Documento: Especificaciones de la Infraestructura de Servidores</strong></li>
+                            <li><strong>Documento: Acceso para Evaluación al Campus Virtual (LMS)</strong></li>
+                            <li><strong>Documento: Anexo 44: Plan de Mantenimiento <em>(Pendiente)</em></strong></li>
+                        </ul>
+                    </td>
+                    <td>El <strong>Diagrama</strong> muestra el diseño para los componentes 1, 2 y 3. Las <strong>Especificaciones</strong> prueban la calidad técnica y el DRP que garantizan el componente 4. El <strong>Acceso al LMS</strong> es la prueba funcional del componente 1.</td>
+                </tr>
+                <tr>
+                    <td class="standard-id">XV-D-2</td>
+                    <td class="requirement-text">Describa cómo la infraestructura virtual es adecuada para proteger los registros y, al mismo tiempo, garantiza que sean razonablemente accesibles.</td>
+                    <td class="components-list">
+                        <ol>
+                            <li>Protección de Registros</li>
+                            <li>Accesibilidad Razonable</li>
+                        </ol>
+                    </td>
+                    <td class="objective">Probar que los datos están seguros (protegidos contra accesos no autorizados) pero al mismo tiempo son fiables y accesibles (alta disponibilidad).</td>
+                    <td>
+                        <ul>
+                            <li><strong>Documento: Especificaciones de la Infraestructura de Servidores</strong></li>
+                            <li><strong>Documento: Evidencia Visual de Cifrado en Reposo</strong> (basado en la Política <strong>PS.PO.12, Sec. 3.1.4</strong>)</li>
+                            <li><strong>Documento: Evidencia de Acuerdo de Nivel de Servicio (SLA)</strong></li>
+                        </ul>
+                    </td>
+                    <td>El componente 1 (Protección) se demuestra con las <strong>Especificaciones</strong> y la <strong>Evidencia Visual</strong>, que prueban el cifrado. El componente 2 (Accesibilidad) se demuestra con el <strong>SLA</strong>, que garantiza contractualmente la alta disponibilidad.</td>
+                </tr>
+                <tr>
+                    <td class="standard-id">XV-D-3</td>
+                    <td class="requirement-text">Describa cómo se protegen los registros de acuerdo con las leyes aplicables y en respuesta a riesgos físicos o cibernéticos previsibles.</td>
+                    <td class="components-list">
+                        <ol>
+                            <li>Cumplimiento de Leyes Aplicables</li>
+                            <li>Respuesta a Riesgos Previsibles</li>
+                        </ol>
+                    </td>
+                    <td class="objective">Demostrar que la universidad cumple con las normativas legales (FERPA) y que gestiona proactivamente los riesgos de ciberseguridad.</td>
+                    <td>
+                        <ul>
+                            <li><strong>Documento: Política de Seguridad de la Información (PS.PO.12)</strong><br><em>(Ver <strong>Sección 3.3.1</strong> para FERPA y <strong>Sección 3.5.2</strong> para auditorías)</em></li>
+                            <li><strong>Documento: Política de Protección de Identidad (PS.PO.11)</strong><br><em>(Ver <strong>Sección 1.6.1</strong> para FERPA)</em></li>
+                            <li><strong>Documento: Plan Institucional de Auditoría de Ciberseguridad</strong></li>
+                        </ul>
+                    </td>
+                    <td>El componente 1 (Leyes) se cumple con la <strong>Política PS.PO.12 (Sec. 3.3.1)</strong> y la <strong>Política PS.PO.11 (Sec. 1.6.1)</strong>. El componente 2 (Riesgos) se aborda con el <strong>Plan de Auditoría</strong>, que es el proceso proactivo para mitigar dichos riesgos.</td>
+                </tr>
+                <tr>
+                    <td class="standard-id">XV-D-4</td>
+                    <td class="requirement-text">Describa los procedimientos de respuesta y recuperación ante desastres según su ubicación física y ambiental.</td>
+                    <td class="components-list">
+                        <ol>
+                            <li>Procedimientos de Respuesta</li>
+                            <li>Procedimientos de Recuperación</li>
+                            <li>Adaptación al Entorno (Nube)</li>
+                        </ol>
+                    </td>
+                    <td class="objective">Probar que existe un plan de acción detallado y validado para responder a un desastre, y que el equipo sabe cómo ejecutarlo.</td>
+                    <td>
+                        <ul>
+                            <li><strong>Documento: Plan de Recuperación ante Desastres (DRP)</strong></li>
+                            <li><strong>Documento: Lista de Contactos del Equipo de Respuesta</strong></li>
+                            <li><strong>Documento: Informe de la Última Prueba del DRP</strong></li>
+                        </ul>
+                    </td>
+                    <td>El <strong>DRP</strong> detalla las fases para los componentes 1 y 2, y está diseñado para el componente 3 (Nube). La <strong>Lista de Contactos</strong> hace el plan accionable y el <strong>Informe de Simulación</strong> valida que los procedimientos funcionan.</td>
+                </tr>
+                <tr>
+                    <td class="standard-id">XV-D-5</td>
+                    <td class="requirement-text">Describa cómo el plan de respuesta incluye contingencias para sostener las operaciones académicas y proteger la información estudiantil.</td>
+                    <td class="components-list">
+                        <ol>
+                            <li>Continuidad de Operaciones Académicas</li>
+                            <li>Protección de la Información Estudiantil</li>
+                        </ol>
+                    </td>
+                    <td class="objective">Demostrar que el plan de recuperación prioriza la continuidad académica y la protección del estudiante, gestionando tanto la tecnología como la comunicación.</td>
+                    <td>
+                        <ul>
+                            <li><strong>Documento: Plan de Recuperación ante Desastres (DRP)</strong><br><em>(Ver <strong>Fase IV:</strong> Continuidad Académica y Comunicación)</em></li>
+                            <li><strong>Documento: Plantillas de Comunicación de Emergencia</strong></li>
+                        </ul>
+                    </td>
+                    <td>El componente 1 (Continuidad Académica) se aborda en la <strong>Fase IV del DRP</strong> y con las <strong>Plantillas de Comunicación</strong>. El componente 2 (Protección) se garantiza a lo largo de todo el <strong>DRP</strong>, que opera bajo los principios de la <strong>Política de Seguridad (PS.PO.12)</strong>.</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+</body>
+</html>
